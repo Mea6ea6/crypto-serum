@@ -3,7 +3,7 @@
 
 # Serum
 
-**A single-page layout mockup for a fictional "Serum NFT" mint site.**
+**A single-page layout mockup of a fictional "Serum NFT" collection page.**
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-open-111827?style=for-the-badge)](https://mea6ea6.github.io/crypto-serum/)
 
@@ -18,7 +18,7 @@
 
 ## About
 
-Serum is a static front-end layout practice project built on the Yandex Practicum web-development course. It recreates a crypto/NFT landing page in the style of a "Serum NFT" mint announcement, with an about block, a wallet-connect/mint block, step-by-step instructions and a claim section. The project exists purely to practice semantic HTML, Flexbox/Grid layout and BEM naming — there is no real backend, wallet integration or minting logic.
+Serum is a static front-end layout practice project built on the Yandex Practicum web-development course. It recreates a crypto/NFT landing page in the style of a "Serum NFT" collection announcement, with an about block, an "Explore the Collection" block, step-by-step instructions and a closing section. All copy is neutral placeholder text. The project exists purely to practice semantic HTML, Flexbox/Grid layout and BEM naming — there is no backend, wallet integration or minting logic, and nothing is collected.
 
 ## Screenshots
 
@@ -28,12 +28,12 @@ Serum is a static front-end layout practice project built on the Yandex Practicu
 
 ## Features
 
-- Responsive layout (Flexbox/Grid) with breakpoints at 1440 / 1199 / 991 / 767 / 580 px
-- Header with anchor navigation to the About and Instructions sections
+- Responsive layout (Flexbox/Grid); no horizontal scroll from 1440 px down to 320 px
+- Header with anchor navigation to the About and "How it works" sections
 - "About" section presenting the fictional NFT drop
-- "Connect wallet / Mint" call-to-action block
+- "Explore the Collection" block with a call-to-action button
 - Step-by-step numbered instructions section with icons
-- "Claim the Solana NFTs" closing section with call-to-action button
+- "Discover the Series" closing section with a "Back to top" button
 - BEM class naming throughout the markup and styles
 
 ## Tech stack
@@ -47,7 +47,7 @@ Serum is a static front-end layout practice project built on the Yandex Practicu
 ```
 crypto-serum/
 ├── css/            # stylesheet (style.css)
-├── img/            # logo, icons, illustrations (SVG/PNG)
+├── img/            # logo, icons, illustrations (SVG)
 └── index.html      # single-page markup
 ```
 

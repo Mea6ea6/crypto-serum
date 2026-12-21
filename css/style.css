@@ -12,7 +12,7 @@
     :focus,:active{outline: none;}
     a:focus,a:active{outline: none;}
 
-    nav,footer,header,aside{display: block;}
+    nav,footer,header,aside,main{display: block;}
 
     html,body{
     height: 100%;
@@ -50,7 +50,7 @@ body {
     color: #fff;
     overflow-x: hidden;
 }
-h3 {
+h1, h2, h3 {
     font-weight: 700;
     font-size: 34px;
     line-height: 120%;
@@ -148,12 +148,10 @@ h3 {
     line-height: 100%;
     color: #00B3C8;
 }
-.about-text__box-title{
+.about-text__box-title {
     font-weight: 800;
     font-size: 47px;
     line-height: 120%;
-}
-.about-text__box-title {
     margin: 12px 0px;
 }
 .about-text__box-text {
@@ -194,7 +192,14 @@ h3 {
     line-height: 140%;
     color: #ffffffbf;
 }
-.connect-text__box-btn img {
+.connect-text__box-btn,
+.claim__btn {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 17px;
+    color: #fff;
+}
+.connect-text__box-btn {
     margin-top: 22px;
     padding: 16px 86px;
     background: radial-gradient(322.87% 288.28% at 104.72% -18.89%, #0EAEC8 0%, #2B45D0 39.06%, #23A9D1 100%);
@@ -202,7 +207,7 @@ h3 {
     border-radius: 6px;
     transition: all 0.3s ease;
 }
-.connect-text__box-btn img:hover {
+.connect-text__box-btn:hover {
     box-shadow: inset 0px 0px 25px #ffffffcf;
 }
 .connect__token {
@@ -346,14 +351,14 @@ h3 {
     color: #B3B4C1;
     margin-bottom: 24px;
 }
-.claim__btn img {
+.claim__btn {
     padding: 16px 86px;
     background: radial-gradient(322.87% 288.28% at 104.72% -18.89%, #0EAEC8 0%, #2B45D0 39.06%, #23A9D1 100%);
     box-shadow: inset 0px 0px 25px rgba(74, 213, 255, 0.18);
     border-radius: 6px;
     transition: all 0.3s ease;
 }
-.claim__btn img:hover {
+.claim__btn:hover {
     box-shadow: inset 0px 0px 25px #B3B4C1;
 }
 
@@ -362,7 +367,7 @@ h3 {
     width: 100%;
 }
 
-/* Адаптив */
+/* Responsive */
 
 @media screen and (max-width: 1440px) {
     .container {
@@ -427,7 +432,7 @@ h3 {
 }
 
 @media screen and (max-width: 767px) {
-    h3 {
+    h1, h2, h3 {
         font-size: 30px;
     }
     .container {
@@ -482,7 +487,7 @@ h3 {
     .container {
         width: 300px;
     }
-    h3 {
+    h1, h2, h3 {
         font-size: 22px;
     }
     .header__item.btn {
@@ -506,9 +511,9 @@ h3 {
     .connect-text__box-title {
         text-align: left;
     }
-    .connect-text__box-btn img{
+    .connect-text__box-btn {
         padding: 16px 82px;
-        margin: 0 auto;
+        margin: 22px auto 0;
     }
     .connect-text__box{
         width: 90%;
@@ -563,7 +568,7 @@ h3 {
         width: 80%;
         font-size: 14px;
     }
-    .claim__btn img{
+    .claim__btn {
         padding: 16px 65px;
     }
     .about-text__box {
